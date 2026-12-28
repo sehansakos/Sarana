@@ -1,0 +1,1 @@
+export default function NotFound() { return <div className="box"><h1>Not found</h1><p className="lead">This record does not exist, or it belongs to someone else. <a href="/staff">Back to the overview</a></p></div>; }

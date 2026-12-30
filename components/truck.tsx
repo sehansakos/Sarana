@@ -13,7 +13,7 @@ export function Truck({ label }: { label: string }) {
       <path d="M152 118h50a6 6 0 0 1 6 6v66h-56Z" className="glass" />
       <path d="M100 126 88 182M112 126l-12 56" className="shine" />
       <path d="M62 214h162v14H62z" className="red" />
-      <path d="M147 118v134M208 196v56" className="seam" />
+      <path d="M147 118v134" className="seam" />
       <rect x="156" y="200" width="18" height="5" rx="2.5" className="ink" />
       <rect x="60" y="232" width="18" height="13" rx="3" className="lamp" />
       <path d="M52 134h9v34h-9a5 5 0 0 1-5-5v-24a5 5 0 0 1 5-5Z" className="ink" /><path d="M60 140h16" className="arm" />

@@ -1,6 +1,6 @@
-# Vehicle carrier service: website and dispatch system
+# Oxiaura vehicle carrier service: website and dispatch system
 
-"Sarana Roadside" is a sample name. You change the name, phone numbers, prices and plans in the staff area, without touching code.
+The site for Oxiaura. Phone numbers, prices and plans are samples: change them in the staff area under Settings, without touching code. The director's message appears on the home page once you fill it in there.
 
 ## What is inside
 

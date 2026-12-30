@@ -297,6 +297,7 @@ export async function saveStaff(id: number | null, fd: FormData): Promise<FormSt
 const SETTINGS = z.object({
   brand_en: f.must(80), brand_si: f.must(80), brand_ta: f.must(80), hotline: f.phone, whatsapp: f.phone, email: f.email,
   office_en: f.text(300), office_si: f.text(300), office_ta: f.text(300), about_en: f.text(2000), about_si: f.text(2000), about_ta: f.text(2000),
+  director_name: f.text(120), director_role: f.text(120), message_en: f.text(2000), message_si: f.text(2000), message_ta: f.text(2000),
   callout_fee: f.int(0, 1_000_000), extra_km_rate: f.int(0, 100_000), start_delay_days: f.int(0, 60),
 } satisfies Record<keyof typeof DEFAULT_SETTINGS, z.ZodType>);
 export async function saveSettings(fd: FormData): Promise<FormState> {

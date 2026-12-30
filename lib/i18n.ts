@@ -8,7 +8,7 @@ const en = {
   metaTitle: "24-hour vehicle carrier service in Sri Lanka",
   metaDesc: "Vehicle broken down or in an accident? A carrier comes to you, day or night, anywhere in Sri Lanka. Yearly membership available.",
   langName: "Language", cur: "Rs",
-  nav: { home: "Home", plans: "Membership", map: "Areas", join: "Register", events: "News", contact: "Contact", menu: "Menu" },
+  nav: { home: "Home", about: "About", plans: "Membership", map: "Areas", join: "Register", events: "News", contact: "Contact", menu: "Menu" },
   hero: {
     title: "Vehicle stopped? We’ll come and carry it.",
     text: "Day or night, anywhere in Sri Lanka, a carrier takes your vehicle to the garage or home you choose.",
@@ -20,6 +20,26 @@ const en = {
     expired: "This membership ended on {date}. Call us to renew it.",
     none: "No membership matches that vehicle and phone number. Check both, or register below.",
   },
+  story: {
+    title: "Rain, an empty road, and the engine will not start.",
+    text: "It can happen on the way to work or at the end of a long trip. Finding a truck you can trust is hard when you are the one standing on the roadside. Call {brand} and we find the carrier, tell you who is coming and take the vehicle where you want it.",
+    note: "Don’t try to pull the vehicle on your own. Tell us first.",
+  },
+  about: {
+    title: "About {brand}", mission: "What we do every day", missionText: "We connect drivers in trouble with a suitable carrier, state the price openly and handle every vehicle with care.",
+    vision: "Where we want to be", visionText: "A Sri Lanka where no driver in any district is left on the road without help.", message: "A message from our director",
+  },
+  benefits: {
+    title: "What members get",
+    items: [
+      ["Help at any hour", "The hotline is open on weekdays, weekends and holidays, day and night."],
+      ["No carrying fee", "Trips within your plan’s free distance cost nothing extra."],
+      ["Every district", "If no carrier is close to you, we send one from the next district."],
+      ["Secured before we move", "The driver straps your vehicle down and checks it before the truck leaves."],
+      ["You know who is coming", "You see the driver’s name, phone number and truck number before the carrier arrives."],
+    ],
+  },
+  who: { title: "Who is it for?", items: ["People who use their vehicle every day", "Drivers who often travel outstation", "Businesses that run several vehicles"], vehicles: "Vehicles we carry" },
   how: {
     title: "What happens when you call",
     steps: [
@@ -86,7 +106,7 @@ const en = {
       ["How long does a carrier take?", "It depends on where you are, the traffic and the weather. We give you an expected time when a carrier is chosen."],
     ],
   },
-  contact: { title: "Contact", whatsapp: "WhatsApp", email: "Email", office: "Office", about: "About us", hello: "Hello, I need a carrier.", staff: "Staff sign in", terms: "Terms", privacy: "Privacy", hotline: "24-hour hotline" },
+  contact: { title: "Contact", whatsapp: "WhatsApp", email: "Email", office: "Office", hello: "Hello, I need a carrier.", staff: "Staff sign in", terms: "Terms", privacy: "Privacy", hotline: "24-hour hotline" },
   vehicles: { car: "Car", van: "Van", suv: "SUV / jeep", cab: "Cab / pickup", three_wheeler: "Three-wheeler", motorcycle: "Motorcycle", small_lorry: "Small lorry" } as Record<string, string>,
   carriers: { flatbed: "Flatbed", wheel_lift: "Wheel lift", crane: "Crane truck" } as Record<string, string>,
   problems: { breakdown: "Engine or breakdown", accident: "Accident", tyre: "Tyre", battery: "Battery", fuel: "Out of fuel", stuck: "Stuck off the road", other: "Something else" } as Record<string, string>,
@@ -128,11 +148,11 @@ const si: Dict = {
   metaTitle: "ශ්‍රී ලංකාව පුරා පැය 24 වාහන කැරියර් සේවාව",
   metaDesc: "වාහනය කැඩුණාද, අනතුරක්ද? දිවා රාත්‍රී ඕනෑම වෙලාවක, ලංකාවේ ඕනෑම තැනකට කැරියර් රථයක් එවනවා. වාර්ෂික සාමාජිකත්වය ලබාගන්න.",
   langName: "භාෂාව", cur: "රු.",
-  nav: { home: "මුල් පිටුව", plans: "සාමාජිකත්වය", map: "ප්‍රදේශ", join: "ලියාපදිංචිය", events: "පුවත්", contact: "සම්බන්ධ වන්න", menu: "මෙනුව" },
+  nav: { home: "මුල් පිටුව", about: "අප ගැන", plans: "සාමාජිකත්වය", map: "ප්‍රදේශ", join: "ලියාපදිංචිය", events: "පුවත්", contact: "සම්බන්ධ වන්න", menu: "මෙනුව" },
   hero: {
-    title: "වාහනය නැවතුණාද? අපි ඇවිත් ගෙනියන්නම්.",
-    text: "දවල් හෝ රෑ, ලංකාවේ ඕනෑම තැනක සිට, ඔබ කියන ගරාජයට හෝ ගෙදරට වාහනය ගෙන යනවා.",
-    call: "දැන් අමතන්න", send: "මගේ ස්ථානය එවන්න", truck: "මෝටර් රථයක් පටවාගත් කැරියර් රථයක්",
+    title: "මාර්ගයේදී වාහනය නතර වුවහොත්, {brand} ඔබ සමඟයි.",
+    text: "වාර්ෂික සාමාජිකත්වයක් ලබාගන්න. පැය 24 පුරා, දිවයිනේ ඕනෑම ප්‍රදේශයක සිට ඔබ තෝරන ගරාජයට හෝ නිවසට අපි වාහනය ප්‍රවාහනය කරනවා.",
+    call: "Hotline අමතන්න", send: "මගේ ස්ථානය එවන්න", truck: "මෝටර් රථයක් පටවාගත් කැරියර් රථයක්",
   },
   check: {
     title: "ඔබේ වාහනයට සාමාජිකත්වය තියෙනවද?", vehicle: "වාහන අංකය", phone: "සාමාජිකත්වයට දුන් දුරකථන අංකය", button: "බලන්න",
@@ -140,17 +160,37 @@ const si: Dict = {
     expired: "මෙම සාමාජිකත්වය {date} දින අවසන් වුණා. අලුත් කරගන්න අපට කතා කරන්න.",
     none: "මේ වාහන අංකයට සහ දුරකථන අංකයට ගැළපෙන සාමාජිකත්වයක් නැහැ. අංක දෙක නැවත බලන්න, නැත්නම් පහළින් ලියාපදිංචි වන්න.",
   },
+  story: {
+    title: "වැසි දිනක, පාළු මාර්ගයක, වාහනය පණ නොගැන්වුණොත්?",
+    text: "රැකියාවට යන අතරතුර හෝ දිගු ගමනක් අවසානයේ මෙවැනි දෙයක් සිදු විය හැකියි. මාර්ගය අසල සිට විශ්වාසවන්ත කැරියර් රථයක් සොයාගැනීම පහසු නැහැ. {brand} අමතන්න. සුදුසු කැරියර් රථය සොයාදීමත්, රියදුරුගේ විස්තර ඔබට දැනුම් දීමත්, වාහනය ඔබ කියන ස්ථානයට භාර දීමත් අපි කරනවා.",
+    note: "තනිවම වාහනය ඇදගෙන යාමට උත්සාහ නොකරන්න. පළමුව අපට දන්වන්න.",
+  },
+  about: {
+    title: "{brand} ගැන", mission: "අපගේ මෙහෙවර", missionText: "අසරණ වූ රියදුරන් සුදුසු කැරියර් රථයක් සමඟ සම්බන්ධ කිරීම, ගාස්තු කල්තියා පැහැදිලිව දැනුම් දීම සහ සෑම වාහනයක්ම අපේම එකක් ලෙස රැකබලා ගැනීම.",
+    vision: "අපගේ දැක්ම", visionText: "කුමන දිස්ත්‍රික්කයක වුවත්, උදව් නොමැතිව මාර්ගයේ සිරවන රියදුරෙක් නැති ලංකාවක්.", message: "අධ්‍යක්ෂතුමාගේ පණිවිඩය",
+  },
+  benefits: {
+    title: "සාමාජික ප්‍රතිලාභ",
+    items: [
+      ["ඕනෑම වේලාවක සහාය", "සතියේ දින, සති අන්ත සහ නිවාඩු දිනවල, දිවා රාත්‍රී දෙකේම අපට කතා කළ හැකියි."],
+      ["ප්‍රවාහන ගාස්තු නැත", "ඔබේ සැලැස්මේ නොමිලේ දුර සීමාව ඇතුළත ගමන් සඳහා අමතර ගෙවීමක් නැහැ."],
+      ["සියලු දිස්ත්‍රික්ක සඳහා", "ඔබ අසල කැරියර් රථයක් නොමැති නම්, යාබද දිස්ත්‍රික්කයකින් එකක් එවනවා."],
+      ["පිටත් වීමට පෙර පරීක්ෂාව", "රියදුරු වාහනය පටිවලින් තදින් බැඳ, නැවත පරීක්ෂා කර ගමන ආරම්භ කරනවා."],
+      ["රියදුරු කවුදැයි කල්තියා දැනගන්න", "ඔහුගේ නම, දුරකථන අංකය සහ රථයේ අංකය පැමිණීමට පෙර ඔබට පෙනෙනවා."],
+    ],
+  },
+  who: { title: "සාමාජිකත්වය සුදුසු වන්නේ කාටද?", items: ["දිනපතා වාහනය භාවිත කරන අයට", "නිතර දුර බැහැර ගමන් කරන රියදුරන්ට", "වාහන කිහිපයක් ඇති ව්‍යාපාර සඳහා"], vehicles: "අප ප්‍රවාහනය කරන වාහන" },
   how: {
-    title: "ඔබ කතා කළාම වෙන දේ",
+    title: "සහාය ලබාගන්නා ආකාරය",
     steps: [
-      ["ආරක්ෂිත තැනකට යන්න", "වාහනය තල්ලු කරන්න පුළුවන් නම් පාරෙන් අයින් කරන්න. හැසඩ් ලයිට් දාලා, වාහන යන පාරෙන් ඈත් වෙලා ඉන්න."],
-      ["කතා කරන්න, නැත්නම් ස්ථානය එවන්න", "ඔබ ඉන්න තැන, වාහන අංකය සහ වුණ දේ අපට කියන්න."],
-      ["කැරියර් එක එන හැටි බලන්න", "එන්නේ කවුද, එයාගේ දුරකථන අංකය සහ එන වෙලාව පෙන්වන ලින්ක් එකක් ඔබට ලැබෙනවා."],
-      ["ගෙනයන තැන තෝරන්න", "ඔබේ ගරාජයට, ගෙදරට හෝ ළඟම ඇති අපේ හවුල්කාර ගරාජයකට වාහනය ගෙන යනවා."],
+      ["ආරක්ෂිත ස්ථානයකට යන්න", "වාහනය තල්ලු කළ හැකි නම් මාර්ගයෙන් ඉවත් කරන්න. අනතුරු සංඥා ලයිට් දල්වා, වාහන ගමන් කරන පැත්තෙන් ඈත්ව සිටින්න."],
+      ["අප අමතන්න, නැතහොත් ස්ථානය එවන්න", "ඔබේ පිහිටීම, වාහන අංකය සහ ගැටලුව දන්වන්න."],
+      ["කැරියර් රථයේ ගමන බලන්න", "රියදුරුගේ නම, දුරකථන අංකය සහ පැමිණෙන වේලාව පෙන්වන සබැඳියක් ඔබට ලැබෙනවා."],
+      ["භාර දෙන ස්ථානය තෝරන්න", "ඔබේ ගරාජයට, නිවසට හෝ අපගේ හවුල්කාර ගරාජයකට වාහනය භාර දෙනවා."],
     ],
   },
   plans: {
-    title: "එක ගෙවීමකින් මුළු අවුරුද්දම", text: "නොමිලේ දෙන දුර ඇතුළත සාමාජිකයන් කිසිම ගාස්තුවක් ගෙවන්නේ නැහැ.",
+    title: "එක් ගෙවීමකින් සම්පූර්ණ වසරක්", text: "නොමිලේ දෙන දුර ඇතුළත සාමාජිකයන් කිසිම ගාස්තුවක් ගෙවන්නේ නැහැ.",
     year: "වසරකට", km: "හැම ගමනකටම කි.මී. {km}ක් නොමිලේ", choose: "මේ සැලැස්මෙන් ලියාපදිංචි වන්න",
     none: "සාමාජිකත්වයක් නැද්ද?", noneText: "ඒත් කතා කරන්න පුළුවන්. ගමනකට මූලික ගාස්තුව රු. {fee}යි, කිලෝමීටරයකට රු. {rate}යි. කැරියර් එක පිටත් වෙන්න කලින් ගාස්තුව ඔබත් එක්ක එකඟ වෙනවා.",
     extra: "නොමිලේ දෙන දුරට වඩා යන සෑම කිලෝමීටරයකටම සාමාජිකයන් රු. {rate}ක් ගෙවනවා.",
@@ -162,11 +202,11 @@ const si: Dict = {
   },
   join: {
     title: "ලියාපදිංචි වන්න", text: "පෝරමය එවන්න. අපි ඔබට කතා කරන්නම්.",
-    tabs: { member: "වාහන හිමියන්", carrier: "කැරියර් හිමියන්", garage: "ගරාජ" },
+    tabs: { member: "වාහන හිමියන්", carrier: "කැරියර් හිමියන්", garage: "ගරාජ්" },
     intro: { member: "ඔබේ වාහනයට වාර්ෂික සාමාජිකත්වයක් ගන්න.", carrier: "ඔබේ කැරියර් රථයට වැඩ ලබාගන්න.", garage: "අපේ පාරිභෝගිකයන්ගේ වාහන ඔබේ ගරාජයට ලබාගන්න." },
-    you: "ඔබේ විස්තර", vehicle: "වාහනය", carrier: "කැරියර් රථය", garage: "ගරාජය",
-    name: "සම්පූර්ණ නම", phone: "දුරකථන අංකය", email: "ඊමේල්", district: "දිස්ත්‍රික්කය", address: "ලිපිනය", optional: "අත්‍යවශ්‍ය නැහැ", select: "තෝරන්න",
-    vehicleNo: "වාහන අංකය", type: "වර්ගය", make: "සමාගම", model: "මොඩලය", year: "වර්ෂය", plan: "සාමාජිකත්වය",
+    you: "ඔබේ විස්තර", vehicle: "වාහනයේ විස්තර", carrier: "කැරියර් රථයේ විස්තර", garage: "ගරාජයේ විස්තර",
+    name: "සම්පූර්ණ නම", phone: "දුරකථන අංකය", email: "ඊමේල් ලිපිනය", district: "දිස්ත්‍රික්කය", address: "ලිපිනය", optional: "අනිවාර්ය නොවේ", select: "තෝරන්න",
+    vehicleNo: "වාහන අංකය", type: "වර්ගය", make: "වාහනයේ සමාගම", model: "මොඩලය", year: "නිෂ්පාදිත වර්ෂය", plan: "සාමාජිකත්වය",
     business: "ව්‍යාපාරයේ නම", capacity: "ධාරිතාව (කි.ග්‍රෑ.)", areas: "ඔබ යන ප්‍රදේශ", garageName: "ගරාජයේ නම", hours: "විවෘත වෙලාවන්", services: "ඔබ කරන සේවා",
     agree: "මේ ඉල්ලීම සඳහා මට කතා කිරීමටත්, මේ විස්තර තබාගැනීමටත් මම එකඟයි.", privacy: "පෞද්ගලිකත්වය",
     send: "එවන්න", sending: "යවමින්…",
@@ -192,7 +232,7 @@ const si: Dict = {
     next: { assigned: "මම පිටත් වුණා", enroute: "මම ආවා", arrived: "වාහනය පැටෙව්වා", loaded: "වාහනය භාර දුන්නා" },
     finished: "මේ වැඩය අවසන්. ස්තූතියි.", closed: "මේ වැඩය දැන් ඔබට අයිති නැහැ. ප්‍රශ්නයක් ඇත්නම් කාර්යාලයට කතා කරන්න.",
   },
-  events: { title: "පුවත්", all: "සියලු පුවත්", none: "තවම පුවත් නැහැ.", back: "පුවත් වෙත" },
+  events: { title: "නවතම පුවත්", all: "සියලු පුවත්", none: "තවම පුවත් නැහැ.", back: "පුවත් වෙත" },
   faq: {
     title: "නිතර අහන ප්‍රශ්න",
     items: [
@@ -202,7 +242,7 @@ const si: Dict = {
       ["කැරියර් එකක් එන්න කොච්චර වෙලා යනවද?", "ඔබ ඉන්න තැන, වාහන තදබදය සහ කාලගුණය අනුව වෙනස් වෙනවා. කැරියර් එකක් තේරූ විට එන වෙලාව කියනවා."],
     ],
   },
-  contact: { title: "සම්බන්ධ වන්න", whatsapp: "WhatsApp", email: "ඊමේල්", office: "කාර්යාලය", about: "අප ගැන", hello: "ආයුබෝවන්, මට කැරියර් එකක් ඕනේ.", staff: "කාර්ය මණ්ඩල පිවිසුම", terms: "කොන්දේසි", privacy: "පෞද්ගලිකත්වය", hotline: "පැය 24 හොට්ලයින්" },
+  contact: { title: "සම්බන්ධ වන්න", whatsapp: "WhatsApp", email: "ඊමේල්", office: "ප්‍රධාන කාර්යාලය", hello: "ආයුබෝවන්, මට කැරියර් එකක් ඕනේ.", staff: "කාර්ය මණ්ඩල පිවිසුම", terms: "කොන්දේසි", privacy: "පෞද්ගලිකත්වය", hotline: "පැය 24 Hotline" },
   vehicles: { car: "කාර්", van: "වෑන්", suv: "SUV / ජීප්", cab: "කැබ්", three_wheeler: "ත්‍රීවීල්", motorcycle: "මෝටර් සයිකල්", small_lorry: "කුඩා ලොරි" },
   carriers: { flatbed: "Flatbed", wheel_lift: "Wheel lift", crane: "ක්‍රේන් රථ" },
   problems: { breakdown: "එන්ජිම හෝ කැඩීමක්", accident: "අනතුරක්", tyre: "ටයරය", battery: "බැටරිය", fuel: "ඉන්ධන ඉවරයි", stuck: "පාරෙන් පිටට ගිහින් හිරවෙලා", other: "වෙන දෙයක්" },
@@ -243,7 +283,7 @@ const ta: Dict = {
   metaTitle: "இலங்கை முழுவதும் 24 மணி நேர வாகன கேரியர் சேவை",
   metaDesc: "வாகனம் பழுதடைந்ததா, விபத்தா? இரவு பகல் எந்நேரமும், இலங்கையில் எங்கும் கேரியர் வரும். வருடாந்த உறுப்புரிமை பெறலாம்.",
   langName: "மொழி", cur: "ரூ.",
-  nav: { home: "முகப்பு", plans: "உறுப்புரிமை", map: "பகுதிகள்", join: "பதிவு", events: "செய்திகள்", contact: "தொடர்பு", menu: "பட்டியல்" },
+  nav: { home: "முகப்பு", about: "எங்களைப் பற்றி", plans: "உறுப்புரிமை", map: "பகுதிகள்", join: "பதிவு", events: "செய்திகள்", contact: "தொடர்பு", menu: "பட்டியல்" },
   hero: {
     title: "வாகனம் நின்றுவிட்டதா? நாங்கள் வந்து ஏற்றிச் செல்கிறோம்.",
     text: "இரவும் பகலும், இலங்கையில் எங்கிருந்தும், நீங்கள் சொல்லும் கராஜுக்கோ வீட்டுக்கோ வாகனத்தைக் கொண்டு செல்கிறோம்.",
@@ -255,6 +295,26 @@ const ta: Dict = {
     expired: "இந்த உறுப்புரிமை {date} அன்று முடிந்தது. புதுப்பிக்க எங்களை அழையுங்கள்.",
     none: "இந்த வாகன இலக்கத்துக்கும் தொலைபேசி எண்ணுக்கும் உறுப்புரிமை இல்லை. இரண்டையும் சரிபாருங்கள், அல்லது கீழே பதிவு செய்யுங்கள்.",
   },
+  story: {
+    title: "மழை நேரம், வெறிச்சோடிய வீதி, வாகனம் இயங்கவில்லை என்றால்?",
+    text: "வேலைக்குச் செல்லும் வழியிலோ நீண்ட பயணத்தின் முடிவிலோ இது நடக்கலாம். வீதியோரம் நின்றுகொண்டு நம்பகமான கேரியரைத் தேடுவது எளிதல்ல. {brand} ஐ அழையுங்கள். கேரியரைக் கண்டுபிடித்து, யார் வருகிறார் என்று சொல்லி, நீங்கள் விரும்பும் இடத்துக்கு வாகனத்தைக் கொண்டு செல்வோம்.",
+    note: "தனியாக வாகனத்தை இழுக்க முயல வேண்டாம். முதலில் எங்களிடம் சொல்லுங்கள்.",
+  },
+  about: {
+    title: "{brand} பற்றி", mission: "நாங்கள் தினமும் செய்வது", missionText: "சிக்கலில் உள்ள சாரதிகளுக்குப் பொருத்தமான கேரியரைக் கண்டுபிடிக்கிறோம். கட்டணத்தை முன்கூட்டியே தெளிவாகச் சொல்கிறோம். ஒவ்வொரு வாகனத்தையும் கவனமாகக் கையாள்கிறோம்.",
+    vision: "எங்கள் இலக்கு", visionText: "எந்த மாவட்டத்திலும் உதவியின்றி வீதியில் சிக்கித் தவிக்கும் சாரதி இல்லாத இலங்கை.", message: "எங்கள் பணிப்பாளரின் செய்தி",
+  },
+  benefits: {
+    title: "உறுப்பினர்களுக்குக் கிடைப்பவை",
+    items: [
+      ["எந்த நேரமும் உதவி", "வார நாட்கள், வார இறுதி, விடுமுறை நாட்கள் எல்லாவற்றிலும் இரவும் பகலும் அழைக்கலாம்."],
+      ["ஏற்றிச் செல்லக் கட்டணம் இல்லை", "உங்கள் திட்டத்தின் இலவச தூரத்துக்குள் மேலதிகமாக எதுவும் செலுத்த வேண்டியதில்லை."],
+      ["எல்லா மாவட்டங்களுக்கும்", "அருகில் கேரியர் இல்லையென்றால், அடுத்த மாவட்டத்திலிருந்து அனுப்புவோம்."],
+      ["புறப்படும் முன் பாதுகாப்பாகக் கட்டப்படும்", "சாரதி வாகனத்தைப் பட்டிகளால் இறுகக் கட்டி, சரிபார்த்த பின்பே புறப்படுவார்."],
+      ["யார் வருகிறார் என்று தெரியும்", "சாரதியின் பெயர், தொலைபேசி எண், லொறி இலக்கம் ஆகியவற்றை அவர் வரும் முன்பே பார்க்கலாம்."],
+    ],
+  },
+  who: { title: "இது யாருக்குப் பொருந்தும்?", items: ["தினமும் வாகனம் பயன்படுத்துவோருக்கு", "அடிக்கடி வெளியூர் செல்லும் சாரதிகளுக்கு", "பல வாகனங்கள் வைத்திருக்கும் வணிகங்களுக்கு"], vehicles: "நாங்கள் ஏற்றும் வாகனங்கள்" },
   how: {
     title: "நீங்கள் அழைத்ததும் நடப்பவை",
     steps: [
@@ -317,7 +377,7 @@ const ta: Dict = {
       ["கேரியர் வர எவ்வளவு நேரம் ஆகும்?", "நீங்கள் இருக்கும் இடம், போக்குவரத்து, வானிலை ஆகியவற்றைப் பொறுத்தது. கேரியரைத் தேர்ந்தெடுத்ததும் நேரத்தைச் சொல்வோம்."],
     ],
   },
-  contact: { title: "தொடர்பு", whatsapp: "WhatsApp", email: "மின்னஞ்சல்", office: "அலுவலகம்", about: "எங்களைப் பற்றி", hello: "வணக்கம், எனக்குக் கேரியர் வேண்டும்.", staff: "பணியாளர் நுழைவு", terms: "விதிமுறைகள்", privacy: "தனியுரிமை", hotline: "24 மணி நேர அழைப்பு எண்" },
+  contact: { title: "தொடர்பு", whatsapp: "WhatsApp", email: "மின்னஞ்சல்", office: "அலுவலகம்", hello: "வணக்கம், எனக்குக் கேரியர் வேண்டும்.", staff: "பணியாளர் நுழைவு", terms: "விதிமுறைகள்", privacy: "தனியுரிமை", hotline: "24 மணி நேர அழைப்பு எண்" },
   vehicles: { car: "கார்", van: "வேன்", suv: "SUV / ஜீப்", cab: "கெப்", three_wheeler: "முச்சக்கர வண்டி", motorcycle: "மோட்டார் சைக்கிள்", small_lorry: "சிறிய லொறி" },
   carriers: { flatbed: "Flatbed", wheel_lift: "Wheel lift", crane: "கிரேன் லொறி" },
   problems: { breakdown: "இயந்திரம் அல்லது பழுது", accident: "விபத்து", tyre: "டயர்", battery: "பேட்டரி", fuel: "எரிபொருள் தீர்ந்தது", stuck: "வீதிக்கு வெளியே சிக்கியது", other: "வேறு ஏதாவது" },
@@ -355,7 +415,7 @@ const ta: Dict = {
 };
 
 export const dict: Record<Lang, Dict> = { si, en, ta };
-export type Tri = "name" | "title" | "body" | "perks" | "brand" | "office" | "about";
+export type Tri = "name" | "title" | "body" | "perks" | "brand" | "office" | "about" | "message";
 /** Picks the language version of a database field and falls back to any filled one. */
 export const pick = (row: Record<string, any>, field: Tri, lang: Lang): string =>
   row[`${field}_${lang}`] || row[`${field}_en`] || row[`${field}_si`] || row[`${field}_ta`] || "";

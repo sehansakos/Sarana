@@ -1,14 +1,17 @@
 // First-run defaults. After "npm run db:setup" the admin changes all of these
 // in the staff area under Settings, with no code change.
 export const DEFAULT_SETTINGS = {
-  brand_en: "Sarana Roadside",
-  brand_si: "සරණ මාර්ග සහාය",
-  brand_ta: "சரண வீதி உதவி",
+  brand_en: "Oxiaura",
+  brand_si: "Oxiaura",
+  brand_ta: "Oxiaura",
   hotline: "0110000000", // placeholder: replace before launch
   whatsapp: "0700000000", // placeholder: replace before launch
   email: "",
   office_en: "", office_si: "", office_ta: "",
   about_en: "", about_si: "", about_ta: "",
+  // Shown in the About section only when filled in.
+  director_name: "", director_role: "",
+  message_en: "", message_si: "", message_ta: "",
   callout_fee: "6000", // LKR, for people without a membership
   extra_km_rate: "180", // LKR per km, beyond the free distance
   start_delay_days: "0", // days between payment and cover starting

@@ -12,6 +12,8 @@ async function main() {
   await d.exec(readFileSync("db/schema.sql", "utf8"));
   for (const [k, v] of Object.entries(DEFAULT_SETTINGS))
     await q("insert into settings values ($1, $2) on conflict do nothing", [k, v]);
+  // Databases made with the earlier sample name move to the new one.
+  await q("update settings set value = 'Oxiaura' where key like 'brand_%' and value in ('Sarana Roadside', 'සරණ මාර්ග සහාය', 'சரண வீதி உதவி')");
   for (const p of DEFAULT_PLANS)
     await q(`insert into plans (id, price, free_km, sort, name_en, name_si, name_ta, perks_en, perks_si, perks_ta)
       values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) on conflict do nothing`,

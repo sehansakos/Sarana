@@ -28,9 +28,9 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 
 export default async function Layout({ children, params }: P & { children: React.ReactNode }) {
   const { lang, t, s } = await publicPage(params);
-  const home = `/${lang}`, brand = pick(s, "brand", lang), office = pick(s, "office", lang), about = pick(s, "about", lang);
+  const home = `/${lang}`, brand = pick(s, "brand", lang), office = pick(s, "office", lang);
   const wa = waLink(s.whatsapp, t.contact.hello);
-  const links: [string, string][] = [[`${home}#plans`, t.nav.plans], [`${home}#map`, t.nav.map], [`${home}#join`, t.nav.join], [`${home}/events`, t.nav.events], ["#contact", t.nav.contact]];
+  const links: [string, string][] = [[`${home}#about`, t.nav.about], [`${home}#plans`, t.nav.plans], [`${home}#map`, t.nav.map], [`${home}#join`, t.nav.join], [`${home}/events`, t.nav.events], ["#contact", t.nav.contact]];
   return (
     <html lang={lang}>
       <body>
@@ -48,7 +48,6 @@ export default async function Layout({ children, params }: P & { children: React
             <div>
               <p>{t.contact.hotline}</p>
               <a className="num" href={telLink(s.hotline)}>{showPhone(s.hotline)}</a>
-              {about && <><h3 style={{ marginTop: "1.6rem" }}>{t.contact.about}</h3><p className="about">{about}</p></>}
             </div>
             <dl>
               <dt>{t.contact.whatsapp}</dt><dd><a href={wa}>{showPhone(s.whatsapp)}</a></dd>

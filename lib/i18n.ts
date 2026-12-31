@@ -51,6 +51,7 @@ const en = {
   },
   plans: {
     eyebrow: "Annual membership fee", title: "Paid just once a year.", choose: "Get this membership",
+    noteBasic: "Eligibility and extra-kilometre charges are subject to terms and conditions.",
     note: "Cover, eligibility, extra-kilometre charges and insurance benefits are subject to terms and conditions.", limit: "The carrier service is limited to {km} km.",
     none: "No membership?", noneText: "You can still call. A trip costs Rs {fee} to start, plus Rs {rate} per km. We agree the price with you before the carrier leaves.",
     extra: "Beyond the free distance, members pay Rs {rate} per km.",
@@ -191,6 +192,7 @@ const si: Dict = {
   },
   plans: {
     eyebrow: "වාර්ෂික සාමාජිකත්ව ගාස්තුව", title: "වසරකට එක් වරක් පමණයි.", choose: "මෙම සාමාජිකත්වය ලබාගන්න",
+    noteBasic: "සුදුසුකම් සහ අමතර කිලෝමීටර ගාස්තු නියමයන් හා කොන්දේසිවලට යටත් වේ.",
     note: "ආවරණය, සුදුසුකම්, අමතර කිලෝමීටර ගාස්තු සහ රක්ෂණ ප්‍රතිලාභ නියමයන් හා කොන්දේසිවලට යටත් වේ.", limit: "කැරියර් පහසුකම කිලෝමීටර {km}කට සීමා වේ.",
     none: "සාමාජිකත්වයක් නැද්ද?", noneText: "ඒත් කතා කරන්න පුළුවන්. ගමනකට මූලික ගාස්තුව රු. {fee}යි, කිලෝමීටරයකට රු. {rate}යි. කැරියර් එක පිටත් වෙන්න කලින් ගාස්තුව ඔබත් එක්ක එකඟ වෙනවා.",
     extra: "නොමිලේ දෙන දුරට වඩා යන සෑම කිලෝමීටරයකටම සාමාජිකයන් රු. {rate}ක් ගෙවනවා.",
@@ -326,6 +328,7 @@ const ta: Dict = {
   },
   plans: {
     eyebrow: "வருடாந்த உறுப்புரிமைக் கட்டணம்", title: "ஆண்டுக்கு ஒரு முறை மட்டுமே.", choose: "இந்த உறுப்புரிமையைப் பெறுங்கள்",
+    noteBasic: "தகுதியும் மேலதிக கிலோமீட்டர் கட்டணங்களும் விதிமுறைகளுக்கும் நிபந்தனைகளுக்கும் உட்பட்டவை.",
     note: "சேவை உள்ளடக்கம், தகுதி, மேலதிக கிலோமீட்டர் கட்டணங்கள், காப்புறுதிப் பலன்கள் ஆகியவை விதிமுறைகளுக்கும் நிபந்தனைகளுக்கும் உட்பட்டவை.", limit: "கேரியர் வசதி {km} கிலோமீட்டருக்கு மட்டுப்படுத்தப்பட்டுள்ளது.",
     none: "உறுப்புரிமை இல்லையா?", noneText: "ஆனாலும் அழைக்கலாம். ஆரம்பக் கட்டணம் ரூ. {fee}, ஒரு கிலோமீட்டருக்கு ரூ. {rate}. கேரியர் புறப்படும் முன் கட்டணத்தை உங்களுடன் பேசி முடிவு செய்வோம்.",
     extra: "இலவச தூரத்துக்கு மேல், உறுப்பினர்கள் ஒரு கிலோமீட்டருக்கு ரூ. {rate} செலுத்துவர்.",

@@ -22,7 +22,7 @@ export const PLACEHOLDER_HOTLINE = DEFAULT_SETTINGS.hotline;
 // {km} in a benefit is replaced by the plan's free distance.
 export const DEFAULT_PLANS = [
   {
-    id: "standard", price: 5500, free_km: 100, sort: 1,
+    id: "standard", price: 5500, free_km: 100, sort: 1, active: true,
     name_en: "Annual membership", name_si: "වාර්ෂික සාමාජිකත්වය", name_ta: "வருடாந்த உறுப்புரிமை",
     badge_en: "", badge_si: "", badge_ta: "",
     note_en: "Charged only once for the whole year", note_si: "වසරකටම එක් වරක් පමණක් අය කෙරේ", note_ta: "முழு ஆண்டுக்கும் ஒரு முறை மட்டுமே அறவிடப்படும்",
@@ -31,8 +31,8 @@ export const DEFAULT_PLANS = [
     perks_ta: "24 மணி நேர கேரியர் சேவையும் அவசர வீதி உதவியும்\n{km} கிலோமீட்டர் வரை கேரியர் வசதி\nநாடு முழுவதும் சேவை வலையமைப்பு",
   },
   {
-    // The insurance benefit must be backed by a policy from a licensed insurer before this plan is sold.
-    id: "plus", price: 7500, free_km: 100, sort: 2,
+    // Off until a licensed insurer backs it. Turn it on in Settings with "On sale: Yes".
+    id: "plus", price: 7500, free_km: 100, sort: 2, active: false,
     name_en: "Annual membership with insurance", name_si: "රක්ෂණාවරණය සමඟ වාර්ෂික සාමාජිකත්වය", name_ta: "காப்புறுதியுடன் வருடாந்த உறுப்புரிமை",
     badge_en: "With insurance", badge_si: "රක්ෂණාවරණය සමඟ", badge_ta: "காப்புறுதியுடன்",
     note_en: "Per year", note_si: "වසරකට", note_ta: "ஆண்டுக்கு",

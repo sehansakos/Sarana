@@ -88,7 +88,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
 
     <section className="band wash" id="plans"><div className="wrap">
       <div className="planhead"><p className="eyebrow">{t.plans.eyebrow}</p><h2>{t.plans.title}</h2></div>
-      <div className="plans">
+      <div className={"plans" + (plans.length === 1 ? " one" : "")}>
         {plans.map((p) => {
           const badge = pick(p, "badge", lang);
           return <div className={"plan" + (badge ? " special" : "")} key={p.id}>
@@ -100,7 +100,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           </div>;
         })}
       </div>
-      <p className="planterms">{t.plans.note}{sameKm && " " + fill(t.plans.limit, { km: plans[0].free_km })}</p>
+      <p className="planterms">{plans.some((p) => p.id === "plus") ? t.plans.note : t.plans.noteBasic}{sameKm && " " + fill(t.plans.limit, { km: plans[0].free_km })}</p>
       <div className="payg"><h3>{t.plans.none}</h3><p>{fill(t.plans.noneText, fees)}</p><p>{fill(t.plans.extra, fees)}</p></div>
     </div></section>
 

@@ -19,19 +19,25 @@ export const DEFAULT_SETTINGS = {
 export type Settings = typeof DEFAULT_SETTINGS;
 export const PLACEHOLDER_HOTLINE = DEFAULT_SETTINGS.hotline;
 
+// {km} in a benefit is replaced by the plan's free distance.
 export const DEFAULT_PLANS = [
   {
-    id: "standard", price: 5000, free_km: 100, sort: 1,
-    name_en: "Standard", name_si: "සාමාන්‍ය", name_ta: "நிலையான",
-    perks_en: "Carrier service day and night\nTaken to any garage or address you choose\nOne vehicle, one full year",
-    perks_si: "දිවා රාත්‍රී කැරියර් සේවාව\nඔබ කියන ඕනෑම ගරාජයකට හෝ ලිපිනයකට\nඑක් වාහනයකට, සම්පූර්ණ වසරක්",
-    perks_ta: "இரவும் பகலும் கேரியர் சேவை\nநீங்கள் சொல்லும் கராஜ் அல்லது முகவரிக்கு\nஒரு வாகனம், ஒரு முழு ஆண்டு",
+    id: "standard", price: 5500, free_km: 100, sort: 1,
+    name_en: "Annual membership", name_si: "වාර්ෂික සාමාජිකත්වය", name_ta: "வருடாந்த உறுப்புரிமை",
+    badge_en: "", badge_si: "", badge_ta: "",
+    note_en: "Charged only once for the whole year", note_si: "වසරකටම එක් වරක් පමණක් අය කෙරේ", note_ta: "முழு ஆண்டுக்கும் ஒரு முறை மட்டுமே அறவிடப்படும்",
+    perks_en: "24-hour carrier service and emergency roadside help\nCarrier service for up to {km} km\nService network across the island",
+    perks_si: "පැය 24 පුරා කැරියර් සේවාව සහ හදිසි මාර්ග සහාය\nකිලෝමීටර {km}ක් දක්වා කැරියර් පහසුකම\nදිවයින පුරා සේවා ජාලය",
+    perks_ta: "24 மணி நேர கேரியர் சேவையும் அவசர வீதி உதவியும்\n{km} கிலோமீட்டர் வரை கேரியர் வசதி\nநாடு முழுவதும் சேவை வலையமைப்பு",
   },
   {
-    id: "plus", price: 7500, free_km: 200, sort: 2,
-    name_en: "Long distance", name_si: "දුර ගමන්", name_ta: "நீண்ட தூரம்",
-    perks_en: "Everything in Standard\nTwice the free carrying distance\nSuited to regular outstation travel",
-    perks_si: "සාමාන්‍ය සැලැස්මේ සියල්ල\nනොමිලේ ගෙනයන දුර දෙගුණයක්\nනිතර දුර ගමන් යන අයට",
-    perks_ta: "நிலையான திட்டத்தில் உள்ள அனைத்தும்\nஇலவச தூரம் இரு மடங்கு\nஅடிக்கடி நீண்ட தூரம் செல்வோருக்கு",
+    // The insurance benefit must be backed by a policy from a licensed insurer before this plan is sold.
+    id: "plus", price: 7500, free_km: 100, sort: 2,
+    name_en: "Annual membership with insurance", name_si: "රක්ෂණාවරණය සමඟ වාර්ෂික සාමාජිකත්වය", name_ta: "காப்புறுதியுடன் வருடாந்த உறுப்புரிமை",
+    badge_en: "With insurance", badge_si: "රක්ෂණාවරණය සමඟ", badge_ta: "காப்புறுதியுடன்",
+    note_en: "Per year", note_si: "වසරකට", note_ta: "ஆண்டுக்கு",
+    perks_en: "All the benefits of the annual membership\nYearly accident insurance cover of Rs 1 million (subject to the insurance conditions)\nYou get the carrier service together with the insurance",
+    perks_si: "වාර්ෂික සාමාජිකත්වයේ සියලු ප්‍රතිලාභ\nරුපියල් ලක්ෂ 10ක වාර්ෂික අනතුරු රක්ෂණාවරණයක් (රක්ෂණ කොන්දේසිවලට යටත්ව)\nරක්ෂණාවරණය සමඟ කැරියර් සේවාවද ඔබට ලැබේ",
+    perks_ta: "வருடாந்த உறுப்புரிமையின் அனைத்துப் பலன்களும்\nரூபாய் 10 இலட்சம் வருடாந்த விபத்துக் காப்புறுதி (காப்புறுதி நிபந்தனைகளுக்கு உட்பட்டது)\nகாப்புறுதியுடன் கேரியர் சேவையும் உங்களுக்குக் கிடைக்கும்",
   },
 ];

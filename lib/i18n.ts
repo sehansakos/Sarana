@@ -50,8 +50,8 @@ const en = {
     ],
   },
   plans: {
-    title: "One payment covers the whole year", text: "Members pay nothing for carrying within the free distance.",
-    year: "per year", km: "{km} km free on every trip", choose: "Register with this plan",
+    eyebrow: "Annual membership fee", title: "Paid just once a year.", choose: "Get this membership",
+    note: "Cover, eligibility, extra-kilometre charges and insurance benefits are subject to terms and conditions.", limit: "The carrier service is limited to {km} km.",
     none: "No membership?", noneText: "You can still call. A trip costs Rs {fee} to start, plus Rs {rate} per km. We agree the price with you before the carrier leaves.",
     extra: "Beyond the free distance, members pay Rs {rate} per km.",
   },
@@ -131,7 +131,7 @@ const en = {
       ["Arrival time", "Any time we give is an estimate. Traffic, weather and distance can change it."],
       ["When we may not be able to help", "We may refuse a trip if loading is unsafe, if the road is closed, or if the police need the vehicle to stay where it is."],
       ["Belongings", "Please take valuables with you before the vehicle is loaded."],
-      ["Insurance", "The membership is a carrier service. It is not an insurance policy."],
+      ["Insurance", "The membership itself is a carrier service, not an insurance policy. If your plan includes insurance, the insurer provides that cover and its policy conditions apply."],
     ],
     privacy: [
       ["What we keep", "Your name, phone number, address, vehicle details, and the location you choose to send when you ask for a carrier."],
@@ -190,8 +190,8 @@ const si: Dict = {
     ],
   },
   plans: {
-    title: "එක් ගෙවීමකින් සම්පූර්ණ වසරක්", text: "නොමිලේ දෙන දුර ඇතුළත සාමාජිකයන් කිසිම ගාස්තුවක් ගෙවන්නේ නැහැ.",
-    year: "වසරකට", km: "හැම ගමනකටම කි.මී. {km}ක් නොමිලේ", choose: "මේ සැලැස්මෙන් ලියාපදිංචි වන්න",
+    eyebrow: "වාර්ෂික සාමාජිකත්ව ගාස්තුව", title: "වසරකට එක් වරක් පමණයි.", choose: "මෙම සාමාජිකත්වය ලබාගන්න",
+    note: "ආවරණය, සුදුසුකම්, අමතර කිලෝමීටර ගාස්තු සහ රක්ෂණ ප්‍රතිලාභ නියමයන් හා කොන්දේසිවලට යටත් වේ.", limit: "කැරියර් පහසුකම කිලෝමීටර {km}කට සීමා වේ.",
     none: "සාමාජිකත්වයක් නැද්ද?", noneText: "ඒත් කතා කරන්න පුළුවන්. ගමනකට මූලික ගාස්තුව රු. {fee}යි, කිලෝමීටරයකට රු. {rate}යි. කැරියර් එක පිටත් වෙන්න කලින් ගාස්තුව ඔබත් එක්ක එකඟ වෙනවා.",
     extra: "නොමිලේ දෙන දුරට වඩා යන සෑම කිලෝමීටරයකටම සාමාජිකයන් රු. {rate}ක් ගෙවනවා.",
   },
@@ -267,7 +267,7 @@ const si: Dict = {
       ["එන වෙලාව", "අප කියන වෙලාව ඇස්තමේන්තුවක් පමණයි. වාහන තදබදය, කාලගුණය සහ දුර අනුව වෙනස් වෙන්න පුළුවන්."],
       ["උදව් කරන්න බැරි වෙන අවස්ථා", "වාහනය පැටවීම අනාරක්ෂිත නම්, පාර වසා ඇත්නම් හෝ වාහනය එතැනම තියන්න පොලිසිය කියනවා නම් ගමන ප්‍රතික්ෂේප වෙන්න පුළුවන්."],
       ["ඔබේ බඩු", "වාහනය පටවන්න කලින් වටිනා දේවල් ඔබ ළඟට ගන්න."],
-      ["රක්ෂණය", "මෙය කැරියර් සේවාවක් පමණයි. රක්ෂණ ඔප්පුවක් නොවෙයි."],
+      ["රක්ෂණය", "සාමාජිකත්වය යනු කැරියර් සේවාවක් මිස රක්ෂණ ඔප්පුවක් නොවෙයි. ඔබේ සැලැස්මට රක්ෂණාවරණයක් ඇතුළත් නම්, එය ලබා දෙන්නේ රක්ෂණ සමාගමයි. එහි ඔප්පුවේ කොන්දේසි අදාළ වෙනවා."],
     ],
     privacy: [
       ["අප තබාගන්නා දේ", "ඔබේ නම, දුරකථන අංකය, ලිපිනය, වාහනයේ විස්තර සහ කැරියර් එකක් ඉල්ලන විට ඔබ එවන ස්ථානය."],
@@ -325,8 +325,8 @@ const ta: Dict = {
     ],
   },
   plans: {
-    title: "ஒரே கட்டணம், முழு ஆண்டுக்கும்", text: "இலவச தூரத்துக்குள் உறுப்பினர்கள் எதுவும் செலுத்த வேண்டியதில்லை.",
-    year: "ஆண்டுக்கு", km: "ஒவ்வொரு பயணத்துக்கும் {km} கி.மீ. இலவசம்", choose: "இந்தத் திட்டத்தில் பதிவு செய்க",
+    eyebrow: "வருடாந்த உறுப்புரிமைக் கட்டணம்", title: "ஆண்டுக்கு ஒரு முறை மட்டுமே.", choose: "இந்த உறுப்புரிமையைப் பெறுங்கள்",
+    note: "சேவை உள்ளடக்கம், தகுதி, மேலதிக கிலோமீட்டர் கட்டணங்கள், காப்புறுதிப் பலன்கள் ஆகியவை விதிமுறைகளுக்கும் நிபந்தனைகளுக்கும் உட்பட்டவை.", limit: "கேரியர் வசதி {km} கிலோமீட்டருக்கு மட்டுப்படுத்தப்பட்டுள்ளது.",
     none: "உறுப்புரிமை இல்லையா?", noneText: "ஆனாலும் அழைக்கலாம். ஆரம்பக் கட்டணம் ரூ. {fee}, ஒரு கிலோமீட்டருக்கு ரூ. {rate}. கேரியர் புறப்படும் முன் கட்டணத்தை உங்களுடன் பேசி முடிவு செய்வோம்.",
     extra: "இலவச தூரத்துக்கு மேல், உறுப்பினர்கள் ஒரு கிலோமீட்டருக்கு ரூ. {rate} செலுத்துவர்.",
   },
@@ -402,7 +402,7 @@ const ta: Dict = {
       ["வரும் நேரம்", "நாங்கள் சொல்லும் நேரம் ஒரு மதிப்பீடு மட்டுமே. போக்குவரத்து, வானிலை, தூரம் ஆகியவற்றால் மாறலாம்."],
       ["உதவ முடியாத சந்தர்ப்பங்கள்", "ஏற்றுவது பாதுகாப்பற்றது என்றால், வீதி மூடப்பட்டிருந்தால், அல்லது வாகனம் அங்கேயே இருக்க வேண்டும் என்று பொலிஸார் சொன்னால் பயணத்தை மறுக்கலாம்."],
       ["உங்கள் பொருட்கள்", "வாகனத்தை ஏற்றும் முன் பெறுமதியான பொருட்களை எடுத்துக்கொள்ளுங்கள்."],
-      ["காப்புறுதி", "இது ஒரு கேரியர் சேவை மட்டுமே. காப்புறுதி ஒப்பந்தம் அல்ல."],
+      ["காப்புறுதி", "உறுப்புரிமை ஒரு கேரியர் சேவை; அது காப்புறுதி ஒப்பந்தம் அல்ல. உங்கள் திட்டத்தில் காப்புறுதி இருந்தால், அதை வழங்குவது காப்புறுதி நிறுவனம். அதன் ஒப்பந்த நிபந்தனைகள் பொருந்தும்."],
     ],
     privacy: [
       ["நாங்கள் வைத்திருப்பவை", "உங்கள் பெயர், தொலைபேசி எண், முகவரி, வாகன விபரங்கள், கேரியர் கேட்கும்போது நீங்கள் அனுப்பும் இடம்."],
@@ -415,7 +415,7 @@ const ta: Dict = {
 };
 
 export const dict: Record<Lang, Dict> = { si, en, ta };
-export type Tri = "name" | "title" | "body" | "perks" | "brand" | "office" | "about" | "message";
+export type Tri = "name" | "title" | "body" | "perks" | "brand" | "office" | "about" | "message" | "badge" | "note";
 /** Picks the language version of a database field and falls back to any filled one. */
 export const pick = (row: Record<string, any>, field: Tri, lang: Lang): string =>
   row[`${field}_${lang}`] || row[`${field}_en`] || row[`${field}_si`] || row[`${field}_ta`] || "";

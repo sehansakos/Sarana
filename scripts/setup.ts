@@ -15,9 +15,13 @@ async function main() {
   // Databases made with the earlier sample name move to the new one.
   await q("update settings set value = 'Oxiaura' where key like 'brand_%' and value in ('Sarana Roadside', 'සරණ මාර්ග සහාය', 'சரண வீதி உதவி')");
   for (const p of DEFAULT_PLANS)
-    await q(`insert into plans (id, price, free_km, sort, name_en, name_si, name_ta, perks_en, perks_si, perks_ta)
-      values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) on conflict do nothing`,
-      [p.id, p.price, p.free_km, p.sort, p.name_en, p.name_si, p.name_ta, p.perks_en, p.perks_si, p.perks_ta]);
+  {
+    const cols = Object.keys(p), vals = Object.values(p);
+    // Adds a missing plan, and replaces one that is still the earlier sample. Plans you edited stay as they are.
+    await q(`insert into plans (${cols}) values (${cols.map((_, i) => "$" + (i + 1))})
+      on conflict (id) do update set ${cols.map((c) => `${c}=excluded.${c}`)}
+      where (plans.name_en, plans.price) in (('Standard', 5000), ('Long distance', 7500))`, vals);
+  }
 
   const reset = process.argv.includes("--reset-password");
   const email = (process.env.ADMIN_EMAIL || "admin@example.com").trim().toLowerCase();

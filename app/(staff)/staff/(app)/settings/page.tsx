@@ -22,7 +22,9 @@ export default async function Page() {
     </div></ActionForm></div>
     {[...plans, null].map((p) => <div className="box" key={p?.id ?? "new-" + plans.length}><h2>{p ? "Plan: " + p.name_en : "Add a plan"}</h2><ActionForm action={savePlan.bind(null, p?.id ?? null)} submit={p ? "Save plan" : "Add plan"}><div className="grid3">
       {L.map(([l, n]) => <Field key={l} name={"name_" + l} label={"Name, " + n} defaultValue={(p as any)?.["name_" + l]} />)}
-      {L.map(([l, n]) => <Field key={l} name={"perks_" + l} label={"Benefits, " + n} area defaultValue={(p as any)?.["perks_" + l]} hint="One on each line." />)}
+      {L.map(([l, n]) => <Field key={l} name={"badge_" + l} label={"Badge, " + n} defaultValue={(p as any)?.["badge_" + l]} optional hint="A plan with a badge gets the dark card." />)}
+      {L.map(([l, n]) => <Field key={l} name={"note_" + l} label={"Line under the price, " + n} defaultValue={(p as any)?.["note_" + l]} optional />)}
+      {L.map(([l, n]) => <Field key={l} name={"perks_" + l} label={"Benefits, " + n} area defaultValue={(p as any)?.["perks_" + l]} hint="One on each line. {km} shows the free distance." />)}
       <Field name="price" label="Price for a year (Rs)" inputMode="numeric" defaultValue={p?.price} /><Field name="free_km" label="Free km on each trip" inputMode="numeric" defaultValue={p?.free_km} /><Field name="active" label="On sale" options={YES_NO} defaultValue={p && !p.active ? "no" : "yes"} /><Field name="sort" label="Position" inputMode="numeric" defaultValue={p?.sort ?? plans.length + 1} />
     </div></ActionForm></div>)}</>;
 }

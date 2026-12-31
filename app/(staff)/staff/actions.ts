@@ -309,12 +309,10 @@ export async function saveSettings(fd: FormData): Promise<FormState> {
 }
 export async function savePlan(id: string | null, fd: FormData): Promise<FormState> {
   await need();
-  const r = read(z.object({ name_en: f.must(60), name_si: f.must(60), name_ta: f.must(60), perks_en: f.text(600), perks_si: f.text(600), perks_ta: f.text(600), price: f.int(0, 10_000_000), free_km: f.int(0, 2000), sort: f.int(0, 99), active: z.enum(["yes", "no"]) }), fd);
+  const r = read(z.object({ name_en: f.must(80), name_si: f.must(80), name_ta: f.must(80), badge_en: f.text(40), badge_si: f.text(40), badge_ta: f.text(40), note_en: f.text(120), note_si: f.text(120), note_ta: f.text(120),
+    perks_en: f.text(600), perks_si: f.text(600), perks_ta: f.text(600), price: f.int(0, 10_000_000), free_km: f.int(0, 2000), sort: f.int(0, 99), active: z.enum(["yes", "no"]).transform((v) => v === "yes") }), fd);
   if (r.bad) return r.bad;
-  const v = r.value;
-  await q(`insert into plans (id, name_en, name_si, name_ta, perks_en, perks_si, perks_ta, price, free_km, sort, active) values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11)
-    on conflict (id) do update set name_en=excluded.name_en, name_si=excluded.name_si, name_ta=excluded.name_ta, perks_en=excluded.perks_en, perks_si=excluded.perks_si, perks_ta=excluded.perks_ta,
-      price=excluded.price, free_km=excluded.free_km, sort=excluded.sort, active=excluded.active`,
-    [id ?? "p" + newToken(4).replace(/[^a-zA-Z0-9]/g, "x"), v.name_en, v.name_si, v.name_ta, v.perks_en, v.perks_si, v.perks_ta, v.price, v.free_km, v.sort, v.active === "yes"]);
+  const row = { id: id ?? "p" + newToken(4).replace(/[^a-zA-Z0-9]/g, "x"), ...r.value }, cols = Object.keys(row);
+  await q(`insert into plans (${cols}) values (${cols.map((_, i) => "$" + (i + 1))}) on conflict (id) do update set ${cols.map((c) => `${c}=excluded.${c}`)}`, Object.values(row));
   return saved();
 }

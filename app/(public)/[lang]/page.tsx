@@ -30,6 +30,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
   const places = districts.map(([id, name]) => ({ id, name, carriers: count(net.carriers, id), garages: count(net.garages, id) }));
   const fees = { fee: money(+s.callout_fee), rate: money(+s.extra_km_rate) };
   const brand = pick(s, "brand", lang), about = pick(s, "about", lang), message = pick(s, "message", lang);
+  const sameKm = plans.length > 0 && plans.every((p) => p.free_km === plans[0].free_km);
   return <>
     <section className="hero">
       <div className="wrap">
@@ -39,7 +40,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           <div className="hero-act">
             <a className="btn dark callbig" href={telLink(s.hotline)}><span>{t.hero.call}</span><b>{showPhone(s.hotline)}</b></a>
             <a className="btn line" href={`/${lang}/help`}>{t.hero.send}</a>
-            <a className="heroplan" href="#plans">{t.nav.plans}: {t.plans.title}</a>
+            <a className="heroplan" href="#plans">{t.plans.eyebrow}</a>
           </div>
         </div>
         <Truck label={t.hero.truck} />
@@ -86,18 +87,20 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
     </div></section>
 
     <section className="band wash" id="plans"><div className="wrap">
-      <h2>{t.plans.title}</h2><p className="lead">{t.plans.text}</p>
+      <div className="planhead"><p className="eyebrow">{t.plans.eyebrow}</p><h2>{t.plans.title}</h2></div>
       <div className="plans">
-        {plans.map((p) => (
-          <div className="plan" key={p.id}>
-            <h3>{pick(p, "name", lang)}</h3>
-            <p className="price">{t.cur} {money(p.price)}<small>{t.plans.year}</small></p>
-            <p className="free">{fill(t.plans.km, { km: p.free_km })}</p>
-            <ul>{pick(p, "perks", lang).split("\n").filter(Boolean).map((x) => <li key={x}>{x}</li>)}</ul>
-            <a className="btn dark" href={`#join-${p.id}`}>{t.plans.choose}</a>
-          </div>
-        ))}
+        {plans.map((p) => {
+          const badge = pick(p, "badge", lang);
+          return <div className={"plan" + (badge ? " special" : "")} key={p.id}>
+            <div className="plantop"><h3>{pick(p, "name", lang)}</h3>{badge && <span className="badge">{badge}</span>}</div>
+            <p className="price">{t.cur} {money(p.price)}</p>
+            <p className="pnote">{pick(p, "note", lang)}</p>
+            <ul>{fill(pick(p, "perks", lang), { km: p.free_km }).split("\n").filter(Boolean).map((x) => <li key={x}>{x}</li>)}</ul>
+            <a className={"btn " + (badge ? "yellow" : "dark")} href={`#join-${p.id}`}>{t.plans.choose}<Arrow /></a>
+          </div>;
+        })}
       </div>
+      <p className="planterms">{t.plans.note}{sameKm && " " + fill(t.plans.limit, { km: plans[0].free_km })}</p>
       <div className="payg"><h3>{t.plans.none}</h3><p>{fill(t.plans.noneText, fees)}</p><p>{fill(t.plans.extra, fees)}</p></div>
     </div></section>
 
@@ -117,3 +120,5 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
     </div></section>
   </>;
 }
+
+const Arrow = () => <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>;

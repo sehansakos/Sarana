@@ -62,7 +62,7 @@ Without these, dispatchers still send links by WhatsApp with one click.
 - [ ] A lawyer has read the Terms and Privacy pages (text is in `lib/i18n.ts`, under `legal`), including your duties under Sri Lanka's Personal Data Protection Act
 - [ ] A native reader has checked the Sinhala and Tamil text (`lib/i18n.ts`)
 - [ ] The business is registered, and you have agreements with carriers about pay, damage and their own insurance
-- [ ] You sell no insurance cover unless a licensed insurer provides it. The site says the membership is not insurance
+- [ ] The "with insurance" plan is backed by a signed agreement with a licensed insurer for the Rs 1 million cover. Until then set it to **On sale: No** in Settings
 - [ ] You ran one real test: request help from a phone, assign a carrier, open the driver link, finish the job
 - [ ] An uptime monitor watches `/api/health`, and you know how to restore a Neon backup
 

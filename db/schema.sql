@@ -11,6 +11,13 @@ create table if not exists plans (
   sort int not null default 0
 );
 
+alter table plans add column if not exists badge_en text not null default '';
+alter table plans add column if not exists badge_si text not null default '';
+alter table plans add column if not exists badge_ta text not null default '';
+alter table plans add column if not exists note_en text not null default '';
+alter table plans add column if not exists note_si text not null default '';
+alter table plans add column if not exists note_ta text not null default '';
+
 create table if not exists staff (
   id serial primary key,
   name text not null,

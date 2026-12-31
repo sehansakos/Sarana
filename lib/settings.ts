@@ -23,5 +23,5 @@ export const getPlans = cache(async (): Promise<Plan[]> => {
   } catch (e) {
     console.error("plans not loaded:", e);
   }
-  return lastPlans ?? [];
+  return lastPlans ?? DEFAULT_PLANS.filter((p) => p.active);
 });

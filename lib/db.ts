@@ -42,12 +42,16 @@ async function open(): Promise<Driver> {
   const dir = path.join(process.cwd(), ".data");
   mkdirSync(dir, { recursive: true });
   const lite = await PGlite.create(path.join(dir, "pg"), { parsers: { [DATE]: (v: string) => v } });
-  return {
+  const local: Driver = {
     q: async (t, p) => (await lite.query(t, p as any[])).rows as any,
     tx: (fn) => lite.transaction((t) => fn(async (s, p) => (await t.query(s, p as any[])).rows as any)),
     exec: async (sql) => void (await lite.exec(sql)),
     end: () => lite.close(),
   };
+  // The local test database sets itself up, so "npm run dev" is enough.
+  const { seed } = await import("./seed");
+  await seed(local.q, local.exec);
+  return local;
 }
 
 const g = globalThis as unknown as { __db?: Promise<Driver> };

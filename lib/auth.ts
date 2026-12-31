@@ -1,11 +1,10 @@
-import { createHash, randomBytes, scrypt as scryptCb, timingSafeEqual } from "node:crypto";
-import { promisify } from "node:util";
+import { createHash, randomBytes } from "node:crypto";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { cache } from "react";
 import { q } from "./db";
 
-const scrypt = promisify(scryptCb) as (p: string, s: string, n: number) => Promise<Buffer>;
+export { checkPassword, hashPassword } from "./password";
 export type Role = "admin" | "dispatcher" | "agent";
 export type Staff = { id: number; name: string; email: string; role: Role; commission_pct: string };
 const COOKIE = "staff_session";
@@ -13,15 +12,6 @@ const DAYS = 7;
 
 export const newToken = (bytes = 18) => randomBytes(bytes).toString("base64url");
 const sha = (s: string) => createHash("sha256").update(s).digest("hex");
-
-export async function hashPassword(password: string) {
-  const salt = randomBytes(16).toString("hex");
-  return `${salt}:${(await scrypt(password.normalize(), salt, 64)).toString("hex")}`;
-}
-export async function checkPassword(password: string, stored: string) {
-  const [salt, key] = stored.split(":");
-  return timingSafeEqual(Buffer.from(key, "hex"), await scrypt(password.normalize(), salt, 64));
-}
 
 export async function startSession(staffId: number) {
   const token = newToken(32);

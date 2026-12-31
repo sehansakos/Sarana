@@ -18,13 +18,11 @@ You need Node.js 22 (nodejs.org).
 
 ```
 npm install
-npm run db:setup     # creates a local database and prints the admin password once
-npm run db:demo      # optional: sample carriers, garages and one member
-npm run dev
+npm run dev          # sets up a local database and prints the admin password once
 ```
 
 Open http://localhost:3000 for the website and http://localhost:3000/staff for the staff area (admin@example.com).
-Stop `npm run dev` before you run a `db:` command: the local database allows one program at a time.
+For sample carriers, garages and one member, stop the site, run `npm run db:demo`, then start it again.
 
 ## 2. Put it online
 
@@ -62,7 +60,7 @@ Without these, dispatchers still send links by WhatsApp with one click.
 - [ ] A lawyer has read the Terms and Privacy pages (text is in `lib/i18n.ts`, under `legal`), including your duties under Sri Lanka's Personal Data Protection Act
 - [ ] A native reader has checked the Sinhala and Tamil text (`lib/i18n.ts`)
 - [ ] The business is registered, and you have agreements with carriers about pay, damage and their own insurance
-- [ ] The "with insurance" plan is backed by a signed agreement with a licensed insurer for the Rs 1 million cover. It starts switched off. Turn it on in Settings with **On sale: Yes**
+- [ ] The "with insurance" plan is backed by a signed agreement with a licensed insurer for the Rs 1 million cover. Until then set it to **On sale: No** in Settings
 - [ ] You ran one real test: request help from a phone, assign a carrier, open the driver link, finish the job
 - [ ] An uptime monitor watches `/api/health`, and you know how to restore a Neon backup
 

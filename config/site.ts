@@ -31,8 +31,8 @@ export const DEFAULT_PLANS = [
     perks_ta: "24 மணி நேர கேரியர் சேவையும் அவசர வீதி உதவியும்\n{km} கிலோமீட்டர் வரை கேரியர் வசதி\nநாடு முழுவதும் சேவை வலையமைப்பு",
   },
   {
-    // Off until a licensed insurer backs it. Turn it on in Settings with "On sale: Yes".
-    id: "plus", price: 7500, free_km: 100, sort: 2, active: false,
+    // Before launch: a licensed insurer must back this cover, or set "On sale: No" in Settings.
+    id: "plus", price: 7500, free_km: 100, sort: 2, active: true,
     name_en: "Annual membership with insurance", name_si: "රක්ෂණාවරණය සමඟ වාර්ෂික සාමාජිකත්වය", name_ta: "காப்புறுதியுடன் வருடாந்த உறுப்புரிமை",
     badge_en: "With insurance", badge_si: "රක්ෂණාවරණය සමඟ", badge_ta: "காப்புறுதியுடன்",
     note_en: "Per year", note_si: "වසරකට", note_ta: "ஆண்டுக்கு",
